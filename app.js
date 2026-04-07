@@ -15,7 +15,8 @@ const seedTasks = [
   { id: 3, name: 'Read cloud notes', status: 'pending' },
   { id: 4, name: 'Push code to GitHub', status: 'done' },
   { id: 5, name: 'Review Docker logs', status: 'pending' },
-  { id: 6, name: 'Clean EC2 instance', status: 'pending' }
+  { id: 6, name: 'Clean EC2 instance', status: 'pending' },
+  { id: 7, name: 'Tea', status: 'pending' }
 ];
 
 const pool = new Pool({
