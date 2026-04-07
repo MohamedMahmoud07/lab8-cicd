@@ -1,0 +1,13 @@
+{
+  "name": "lab8-cicd",
+  "version": "1.0.0",
+  "description": "Multi-container Node.js + PostgreSQL app with CI/CD",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
